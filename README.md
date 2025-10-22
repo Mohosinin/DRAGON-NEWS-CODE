@@ -1,16 +1,47 @@
-# React + Vite
+# 📰 DRAGON NEWS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive news portal built with **React**, **React Router**, and **Firebase Authentication**.  
+The app displays categorized news articles, supports user login/registration, and provides a seamless browsing experience.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 🔐 **Firebase Authentication**
+  - Email/Password sign up and login
+  - Google Sign-In
+  - Logout and authentication state handling
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📰 **Dynamic News Display**
+  - Categorized news cards
+  - Marquee headlines for trending updates
+  - Reusable components for consistent UI
 
-## Expanding the ESLint configuration
+- ⚛️ **React Router**
+  - Protected/private routes
+  - Nested layouts for main, news, and authentication pages
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🎨 **Modern UI**
+  - Responsive design for all devices
+  - Elegant card layout for news articles
+  - Clean typography and consistent theme
+
+---
+
+## 🧩 Tech Stack
+
+| Category        | Technologies Used                                  |
+|-----------------|-----------------------------------------------------|
+| **Frontend**    | React, React Router, Context API, React Icons       |
+| **Backend**     | Firebase (Auth + Hosting)                           |
+| **Styling**     | Tailwind CSS / Bootstrap / Custom CSS               |
+| **Utilities**   | date-fns (for date formatting), react-fast-marquee  |
+
+---
+
+## 🛠️ Installation & Setup
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/Mohosinin/DRAGON-NEWS-CODE.git
+cd DRAGON-NEWS-CODE
